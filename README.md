@@ -1,12 +1,12 @@
 <a href="https://www.qebalah.dev/">
-  <img src="./assets/hero.svg" width="100%" alt="Mohammad Qebalah — Lead Software Engineer" />
+  <img src="./assets/hero.svg" width="100%" alt="Mohammad Qebalah — Full Stack AI Engineer" />
 </a>
 
 <p align="center">
   <a href="https://www.qebalah.dev/"><img src="https://img.shields.io/badge/qebalah.dev-0b0b0c?style=for-the-badge&logo=googlechrome&logoColor=f4f4f5" /></a>
   <a href="https://www.linkedin.com/in/mohammad-qebalah-4b6a30175"><img src="https://img.shields.io/badge/LinkedIn-0b0b0c?style=for-the-badge&logo=linkedin&logoColor=e10613" /></a>
   <a href="https://x.com/MoahmmadAhamd"><img src="https://img.shields.io/badge/@MoahmmadAhamd-0b0b0c?style=for-the-badge&logo=x&logoColor=f4f4f5" /></a>
-  <a href="mailto:mohammad.qb@qblab.co"><img src="https://img.shields.io/badge/mohammad.qb@qblab.co-0b0b0c?style=for-the-badge&logo=gmail&logoColor=f4f4f5" /></a>
+  <a href="mailto:mohammadqebalah@gmail.com"><img src="https://img.shields.io/badge/mohammadqebalah@gmail.com-0b0b0c?style=for-the-badge&logo=gmail&logoColor=f4f4f5" /></a>
 </p>
 
 <br/>
@@ -59,7 +59,7 @@ I'm a full-stack engineer who has led engineering teams and takes products from 
 ## ⌁ Let's build something
 
 ```diff
-+ Open to:  Lead / Staff / Head-of-Engineering roles · founding engineer · consulting via QB Lab
-+ Where:    Dubai · remote · global
-+ Reach me: mohammad.qb@qblab.co
++ Open to:  Full Stack AI Engineer · Forward Deployed Engineer · Senior Full Stack roles
++ Where:    Dubai, UAE · available immediately
++ Reach me: mohammadqebalah@gmail.com
 ```
